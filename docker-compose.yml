@@ -15,8 +15,9 @@ services:
       # session-signing secret. There are no built-in defaults.
       - ADMIN_PASSWORD=${ADMIN_PASSWORD:-}
       - JWT_SECRET=${JWT_SECRET:-}
-      - NEXT_PUBLIC_BSV_API_URL=${BSV_API_URL:-https://api.blacksentinel.com}
-      - NEXT_PUBLIC_BSV_WS_URL=${BSV_WS_URL:-wss://ws.blacksentinel.com}
+      # Your own endpoints, if any. Nothing is contacted by default.
+      - NEXT_PUBLIC_BSV_API_URL=${BSV_API_URL:-}
+      - NEXT_PUBLIC_BSV_WS_URL=${BSV_WS_URL:-}
       - NEXT_PUBLIC_BSV_ENV=${BSV_ENV:-production}
     restart: unless-stopped
     healthcheck:

@@ -146,8 +146,8 @@ node .next/standalone/server.js
 
 | Variable | Description | Example |
 |----------|-------------|---------|
-| `NEXT_PUBLIC_BSV_API_URL` | API endpoint | `https://api.blacksentinel.com` |
-| `NEXT_PUBLIC_BSV_WS_URL` | WebSocket endpoint | `wss://ws.blacksentinel.com` |
+| `NEXT_PUBLIC_BSV_API_URL` | API endpoint | empty |
+| `NEXT_PUBLIC_BSV_WS_URL` | WebSocket endpoint | empty |
 | `NEXT_PUBLIC_BSV_ENV` | Environment name | `production` |
 
 ### Optional (Threat Intel Feeds)
@@ -213,6 +213,6 @@ node .next/standalone/server.js
 
 ## Support
 
-- **Documentation:** https://docs.blacksentinel.com/vision
-- **Support:** support@blacksentinel.com
+- **Documentation:** https://blacksentinel.tech
+- **Support:** https://blacksentinel.tech/contact/
 - **Issues:** https://github.com/blacksentinel/vision/issues
