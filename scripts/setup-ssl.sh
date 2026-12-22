@@ -6,8 +6,8 @@
 
 set -e
 
-DOMAIN="vision.blacksentinel.com"
-EMAIL="admin@blacksentinel.com"
+DOMAIN="${1:?Usage: setup-ssl.sh <domain> <email>}"
+EMAIL="${2:?Usage: setup-ssl.sh <domain> <email>}"
 
 echo "Setting up SSL certificates for $DOMAIN"
 
@@ -20,9 +20,8 @@ fi
 # Obtain certificate
 certbot certonly \
   --nginx \
-  -d $DOMAIN \
-  -d www.$DOMAIN \
-  --email $EMAIL \
+  -d "$DOMAIN" \
+  --email "$EMAIL" \
   --agree-tos \
   --non-interactive
 

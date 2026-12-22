@@ -3,7 +3,7 @@
 // Free / Open-Source Edition: Dark Web Intel, AI Correlation, Threat
 // Predictions, Attack Paths, AI Copilot, and Knowledge Graph are paid-plan
 // only — their components are not included in this repository's source at
-// all (not just disabled behind a flag). See blacksentinel.io for the full
+// all (not just disabled behind a flag). See blacksentinel.tech for the full
 // platform.
 
 import { useState, useEffect, useSyncExternalStore } from "react";
